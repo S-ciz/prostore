@@ -1,9 +1,9 @@
+import Home from "./pages/Home.jsx";
 
-
-const App = ()=>{
-
-  return <h1 className="text-bold text-red-600">Welcome</h1>
-}
-
+const App = () => {
+  <>
+    <Home />
+  </>;
+};
 
 export default App;
