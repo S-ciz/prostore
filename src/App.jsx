@@ -1,8 +1,10 @@
-import Home from "./pages/Home.jsx";
-
+import Home from "./pages/Home";
+import Footer from "./components/Footer";
 const App = () => {
-  <>
-    <Home />
+  return <>
+  <Home/>
+
+  <Footer/>
   </>;
 };
 
