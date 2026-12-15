@@ -45,7 +45,7 @@ const Courasel = () => {
        
 
     
-    return ( <div className="flex gap-2 items-center px-5 mt-10">
+    return ( <div className="flex gap-2 items-center  mt-20">
     
     <button onClick={()=> toggle("left")} className="cursor-pointer"> <ChevronLeftCircle/> </button>
       
